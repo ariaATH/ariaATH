@@ -1,6 +1,6 @@
 # Hi, I'm Aria Talebi 👋
 
-**Computer Engineering Undergraduate** at **Shiraz University of Technology (SUTech)** *(GPA: 17.80 / 20)*  
+**Computer Engineering Undergraduate** at **Shiraz University of Technology (SUTech)**  
 Focused on **Software Engineering, Distributed Systems, and Blockchain Engineering**.
 
 I enjoy designing clean, scalable software architectures and exploring decentralized protocols, smart contract security, and backend systems. Currently preparing for an English-taught Master's program in Computer Science / Software Engineering in **Austria**.
