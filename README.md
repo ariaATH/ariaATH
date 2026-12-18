@@ -16,8 +16,7 @@ I enjoy designing clean, scalable software architectures and exploring decentral
 
 ---
 
-### 📌 Featured Projects *(این بخش رو بعد از پین کردن پروژه‌ها با لینک واقعی پر کن)*
-
+### 📌 Featured Projects 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
 | **[Project 1 — e.g., B.Sc. Thesis / Backend System]** | Short 1-line technical description of problem & solution | `Python` `FastAPI` `PostgreSQL` |
