@@ -39,4 +39,4 @@ I build full-stack web applications, mobile apps, and EVM smart contracts with c
 
 ### 📫 Connect With Me
 - **LinkedIn:** [linkedin.com/in/ariatalebi](https://www.linkedin.com/in/ariatalebi/)
-- **Location:** Shiraz, Iran → Targeting Vienna / Graz / Linz, Austria 🇦🇹
+- **Location:** Shiraz, Iran 
