@@ -1,50 +1,40 @@
-# 👋 Hey there, I'm Aria talebi
+# Hi, I'm Aria Talebi 👋
+
+**Computer Engineering Undergraduate** at **Shiraz University of Technology (SUTech)** *(GPA: 17.80 / 20)*  
+Focused on **Software Engineering, Distributed Systems, and Blockchain Engineering**.
+
+I enjoy designing clean, scalable software architectures and exploring decentralized protocols, smart contract security, and backend systems. Currently preparing for an English-taught Master's program in Computer Science / Software Engineering in **Austria**.
 
 ---
 
-## 🚀 About Me
-I'm a Senior Blockchain developer and smart contract developer
+### 🛠️ Technical Stack
 
-- 🔗 Building advanced smart contracts and Web3 tooling
-
-🧱 Exploring new blockchain architectures and L2 scaling solutions
-
-🪙 Experimenting with DeFi protocols and token standards
-- 💬 Ask me about blockchain, backend architectures, or contract 
+- **Languages:** Python · Java · JavaScript / TypeScript · C/C++ · Solidity · SQL
+- **Blockchain & Web3:** Foundry · Hardhat · Smart Contracts (EVM / Sei) · Web3.js / Ethers.js
+- **Backend & Web:** Node.js · FastAPI / Django *(edit to match yours)* · REST APIs · PostgreSQL / MySQL
+- **Systems & Tools:** Linux · Git & GitHub · Docker · LaTeX
 
 ---
 
-## 🛠️ Skills & Tools
+### 📌 Featured Projects *(این بخش رو بعد از پین کردن پروژه‌ها با لینک واقعی پر کن)*
 
-| Backend       | Blockchain         | 
-|---------------|--------------------|
-| Python , java | Solidity           |
-| FastAPI       | Web3.py, ethers.py |
-
----
-
-## 🏆 Certificates
-
-### Scrum Foundations
-**Issuer:** Ultima Training Tech Co.  
-**Date:** December 26, 2024  
-
-Completed the Scrum Foundations course, gaining a solid understanding of Agile principles, Scrum roles, events, and artifacts, with a focus on effective teamwork and modern software development practices.
-
-📄 [View Certificate](certificate1.jpg)
+| Project | Description | Tech Stack |
+| :--- | :--- | :--- |
+| **[Project 1 — e.g., B.Sc. Thesis / Backend System]** | Short 1-line technical description of problem & solution | `Python` `FastAPI` `PostgreSQL` |
+| **[Project 2 — e.g., Blockchain / Smart Contract]** | Smart contract engineering & automated testing suite with Foundry | `Solidity` `Foundry` `EVM` |
+| **[Project 3 — e.g., Academic OS / Algorithms / DB]** | University systems or algorithms project from SUTech CE | `C++` / `Java` |
+| **[Project 4 — e.g., Full-Stack Web App]** | Clean full-stack application with REST API & auth | `TypeScript` `Node.js` `React` |
 
 ---
 
-### Introduction to Blockchain & Solidity
-**Issuer:** Scientific Association of Computer Engineering, Shiraz University  
-**Date:** April 2025  
+### 🎓 Academic Background
+- **B.Sc. in Computer Engineering** — Shiraz University of Technology (`2023 – 2027`)
+- **Core Coursework:** Data Structures & Algorithms, Operating Systems, Computer Architecture, Database Systems, Computer Networks, Software Engineering, Artificial Intelligence.
+- **Organization:** Member of [@sutech-ce](https://github.com/sutech-ce)
 
-Participated in a technical workshop focused on blockchain fundamentals, Ethereum concepts, and smart contract development using Solidity.
+---
 
-📄 [View Certificate](certificate2.jpg)
-
-## 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ariaATH&show_icons=true)
-
-
+### 📫 Connect With Me
+- **LinkedIn:** [linkedin.com/in/ariatalebi](https://www.linkedin.com/in/ariatalebi/)
+- **Email:** `[your.email@example.com]`
+- **Location:** Shiraz, Iran → Targeting Vienna / Graz / Linz, Austria 🇦🇹
